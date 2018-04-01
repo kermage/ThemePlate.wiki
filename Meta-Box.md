@@ -12,11 +12,12 @@ ThemePlate()->user_meta( $config );
 Each meta box is configured using these following keys:
 
 ### Required
-* `id`
+* `id` 
 * `title`
 * `fields`
 
 ### Optional
+* `description`
 * `show_on`
 * `hide_on`
 * `style`
