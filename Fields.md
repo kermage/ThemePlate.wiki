@@ -24,6 +24,8 @@ array(
 ## Config
 Each field is configured using these following keys:
 
+> These are all optional but must have at least one key for the field to show
+
 * `title`
 * `description`
 * `type`
