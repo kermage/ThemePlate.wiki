@@ -16,22 +16,22 @@ Each meta box is configured using these following keys:
 * `title`
 * `fields`
 
-### Optional
-* `description`
-* `show_on`
-* `hide_on`
-* `style`
-* `priority`
+### Optional - _(defaults)_
+* `description` - _''_
+* `show_on` - _array()_
+* `hide_on` - _array()_
+* `style` - _''_
+* `priority` - _'default'_
 
 #### Specifics
 ##### Post
-* `screen`
-* `context`
+* `screen` - _array()_
+* `context` - _'advanced'_
 
 ##### Term
-* `taxonomy`
+* `taxonomy` - _array()_
 
 ##### Settings
-* `page`
-* `context`
+* `page` - _'options'_
+* `context` - _'normal'_
 
