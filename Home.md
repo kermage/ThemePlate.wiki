@@ -1,11 +1,12 @@
 Welcome to the ThemePlate wiki!
 
 ## List of Abilities
-1. Register custom post types
-2. Create option pages
-3. Add meta boxes
-4. Clean front-end markup
-5. Clean navigation menus
+1. Add custom meta boxes
+2. Register custom post types
+3. Register custom taxonomies
+4. Create options pages
+5. Add custom columns
+6. Clean front-end markup
 
 ## Available Field Types
 * Text
@@ -26,5 +27,4 @@ Welcome to the ThemePlate wiki!
 * Page
 * User
 * Term
-* Group
 * HTML
