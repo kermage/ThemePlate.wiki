@@ -12,9 +12,9 @@ Each options page is configured using these following keys:
 * `id`
 * `title`
 
-### Optional
-* `parent`
-* `menu`
-* `icon`
-* `position`
-* `capability`
+### Optional - _(defaults)_
+* `parent` - _''_
+* `menu` - _`title`_
+* `icon` - _''_
+* `position` - _null_
+* `capability` - _'manage_options'_
