@@ -13,6 +13,6 @@ Each column is configured using these following keys:
 * `title`
 * `callback`
 
-### Optional
-* `position`
-* `callback_args`
+### Optional - _(defaults)_
+* `position` - _0_
+* `callback_args` - _array()_
