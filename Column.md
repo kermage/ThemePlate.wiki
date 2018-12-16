@@ -1,4 +1,4 @@
-## Creation
+## Addition
 accepts 1 parameter - the array of column configuration
 
 ```php
