@@ -13,5 +13,13 @@ Each custom post type is configured using these following keys:
 * `singular`
 * `plural`
 
-### Optional
+### Optional - _(defaults)_
 * `args`
+
+```php
+array(
+    'labels' => array() // with `singular` and `plural`
+    'public' => true,
+    'show_in_rest' => true,
+)
+```
