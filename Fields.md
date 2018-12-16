@@ -26,15 +26,15 @@ Each field is configured using these following keys:
 
 > These are all optional but must have at least one key for the field to show
 
-* `title`
-* `description`
-* `type`
-* `default`
-* `style`
-* `repeatable`
+* `title` - _''_
+* `description` - _''_
+* `type` - _'text'_
+* `default` - _''_
+* `style` - _''_
+* `repeatable` - _false_
 
 ### Specifics
-* `options`
+* `options` - _array()_
   * Select, Radio, Checkbox
   * Color
   * Number, Range
@@ -42,7 +42,7 @@ Each field is configured using these following keys:
   * Page
   * User
   * Term
-* `multiple`
+* `multiple` - _false_
   * Select, File, Post, Page, User, Term
-* `none`
+* `none` - _false_
   * Select, Post, Page, User, Term
