@@ -2,18 +2,18 @@
 array(
     'fields' => array(
         'field_1_id' => array(
-            'name' => 'Sample Field',
-            'desc' => 'Its description',
+            'title' => 'Sample Field',
+            'description' => 'Its description',
             'type' => 'text',
         ),
         'id_of_2' => array(
-            'name' => 'Choose One',
+            'title' => 'Choose One',
             'type' => 'select',
             'options' => array( 'Candy', 'Chips', 'Chocolate' ),
         ),
         'sample' => array(
-            'name' => 'Create a carousel',
-            'desc' => 'Using multiple images',
+            'title' => 'Create a carousel',
+            'description' => 'Using multiple images',
             'type' => 'file',
             'multiple' => true,
         ),
@@ -24,10 +24,10 @@ array(
 ## Config
 Each field is configured using these following keys:
 
-* `name`
-* `desc`
+* `title`
+* `description`
 * `type`
-* `std`
+* `default`
 * `style`
 * `repeatable`
 
