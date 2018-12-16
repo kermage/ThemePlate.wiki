@@ -1,4 +1,4 @@
-## Creation
+## Registration
 accepts 1 parameter - the array of custom post type configuration
 
 ```php
