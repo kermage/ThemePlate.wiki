@@ -5,6 +5,7 @@ accepts 1 parameter - the array of meta box configuration
 ThemePlate()->post_meta( $config );
 ThemePlate()->term_meta( $config );
 ThemePlate()->user_meta( $config );
+ThemePlate()->menu_meta( $config );
 ```
 
 ## Config
