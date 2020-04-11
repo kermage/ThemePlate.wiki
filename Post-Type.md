@@ -21,5 +21,8 @@ array(
     'labels' => array() // with `singular` and `plural`
     'public' => true,
     'show_in_rest' => true,
+    'rewrite' => array(
+        'with_front' => false,
+    ),
 )
 ```
