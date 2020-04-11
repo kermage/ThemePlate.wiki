@@ -5,8 +5,9 @@ Welcome to the ThemePlate wiki!
 2. Register custom post types
 3. Register custom taxonomies
 4. Create options pages
-5. Add custom columns
+5. Add custom admin columns
 6. Clean front-end markup
+7. Clean nav menu walker
 
 ## Available Field Types
 * Text
@@ -28,3 +29,4 @@ Welcome to the ThemePlate wiki!
 * User
 * Term
 * HTML
+* Link
