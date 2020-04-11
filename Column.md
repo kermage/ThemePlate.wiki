@@ -12,6 +12,7 @@ Each column is configured using these following keys:
 * `id`
 * `title`
 * `callback`
+* `post_type`, `taxonomy`, `users`
 
 ### Optional - _(defaults)_
 * `position` - _0_
